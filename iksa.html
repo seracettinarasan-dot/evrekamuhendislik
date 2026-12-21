@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İksa Projesi ve Derin Kazı Desteği | Erzurum | Evreka Mühendislik</title>
+<meta name="description" content="Erzurum merkezli Evreka Mühendislik’ten iksa projesi: kazıklı iksa, kesişen kazık, Berlin duvarı ve şev stabilitesi. Sonlu elemanlar ve Winkler analizleriyle tasarım.">
+<link rel="canonical" href="https://evrekamuhendislik.com/iksa.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Evreka Mühendislik ve Danışmanlık">
+<meta property="og:title" content="İksa ve derin kazı destek projeleri">
+<meta property="og:description" content="Erzurum merkezli Evreka Mühendislik’ten iksa projesi: kazıklı iksa, kesişen kazık, Berlin duvarı ve şev stabilitesi. Sonlu elemanlar ve Winkler analizleriyle tasarım.">
+<meta property="og:url" content="https://evrekamuhendislik.com/iksa.html">
+<meta property="og:image" content="https://evrekamuhendislik.com/paylasim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"İksa ve derin kazı destek projeleri","serviceType":"İksa ve derin kazı","url":"https://evrekamuhendislik.com/iksa.html","description":"Erzurum merkezli Evreka Mühendislik’ten iksa projesi: kazıklı iksa, kesişen kazık, Berlin duvarı ve şev stabilitesi. Sonlu elemanlar ve Winkler analizleriyle tasarım.","areaServed":{"@type":"Country","name":"Türkiye"},"provider":{"@type":"ProfessionalService","name":"Evreka Mühendislik ve Danışmanlık","url":"https://evrekamuhendislik.com/","telephone":"+905551858376","image":"https://evrekamuhendislik.com/paylasim.jpg","address":{"@type":"PostalAddress","streetAddress":"Kazım Karabekir Paşa Mah. Kuru Hapan Sok. Gürcükapı İş Merkezi No: 2/601","addressLocality":"Yakutiye","addressRegion":"Erzurum","addressCountry":"TR"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://evrekamuhendislik.com/"},{"@type":"ListItem","position":2,"name":"İksa ve derin kazı","item":"https://evrekamuhendislik.com/iksa.html"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hizmet.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+<pattern id="dense" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#2a1a0c" fill-opacity=".38"/><circle cx="5.5" cy="5.5" r="1.1" fill="#2a1a0c" fill-opacity=".3"/></pattern>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1" fill="#000" fill-opacity=".13"/><circle cx="10" cy="10" r="1.3" fill="#000" fill-opacity=".1"/><circle cx="11" cy="2" r=".8" fill="#fff" fill-opacity=".18"/></pattern>
+<g id="rigbase">
+<rect x="14" y="-34" width="250" height="34" rx="17" fill="#2b3035"/>
+<rect x="22" y="-29" width="234" height="7" rx="3.5" fill="#454d55"/>
+<circle cx="34" cy="-15" r="10" fill="#4f575f"/><circle cx="244" cy="-15" r="10" fill="#4f575f"/>
+<circle cx="80" cy="-12" r="6" fill="#5b646c"/><circle cx="124" cy="-12" r="6" fill="#5b646c"/><circle cx="168" cy="-12" r="6" fill="#5b646c"/><circle cx="208" cy="-12" r="6" fill="#5b646c"/>
+<path d="M36 -40V-98H198L214 -114H262V-40Z" fill="#f0b429"/>
+<rect x="36" y="-58" width="226" height="18" fill="#d39417"/>
+<rect x="214" y="-114" width="48" height="74" fill="#c4860f"/>
+<rect x="222" y="-104" width="32" height="5" fill="#a96f08"/><rect x="222" y="-90" width="32" height="5" fill="#a96f08"/>
+<path d="M44 -98V-162H96L108 -140V-98Z" fill="#f0b429"/>
+<path d="M52 -154H91L100 -137V-112H52Z" fill="#a9d3e8"/><path d="M52 -154H70L60 -112H52Z" fill="#fff" fill-opacity=".35"/>
+<path d="M14 -168L118 -98" stroke="#3b4248" stroke-width="11" stroke-linecap="round"/>
+<path d="M14 -64L50 -58" stroke="#3b4248" stroke-width="11" stroke-linecap="round"/>
+<path d="M150 -98L16 -240" stroke="#6a737b" stroke-width="6" stroke-linecap="round"/>
+<rect x="-13" y="-350" width="26" height="344" fill="#3b4248"/>
+<rect x="-13" y="-350" width="7" height="344" fill="#5d666e"/>
+<path d="M-13 -300H13M-13 -250H13M-13 -200H13M-13 -150H13M-13 -100H13" stroke="#2b3035" stroke-width="2"/>
+<rect x="-22" y="-364" width="44" height="18" rx="3" fill="#2b3035"/>
+<circle cx="0" cy="-355" r="6" fill="#8a939b"/>
+<text x="168" y="-68" font-family="Archivo,system-ui,sans-serif" font-weight="800" font-size="17" fill="#3a2800">BG-18</text>
+</g>
+</defs>
+</svg>
+<header><div class="in">
+<a class="logo" href="./" aria-label="Evreka Mühendislik ana sayfa"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="var(--clay)"/><path d="M0 22H40V40H0Z" fill="#7a3017"/><rect x="17" y="6" width="6" height="30" fill="#f4e8cc"/><path d="M14 30H26M14 25H26" stroke="#f4e8cc" stroke-width="2"/><path d="M0 22H40" stroke="#f0b429" stroke-width="2"/></svg><span><b>EVREKA</b><small>Mühendislik ve Danışmanlık</small></span></a>
+<nav aria-label="Hizmetler"><a href="cfa-kazik.html">CFA kazık</a><a href="fdp-kazik.html">FDP kazık</a><a href="fore-kazik.html">Fore kazık</a><a href="zemin-iyilestirme.html">Zemin iyileştirme</a><a href="iksa.html" aria-current="page">İksa ve derin kazı</a><a href="./#iletisim">İletişim</a></nav>
+</div></header>
+<main>
+<section class="band top"><div class="wrap">
+<div><div class="crumb"><a href="./">Ana sayfa</a> / İksa ve derin kazı</div>
+<h1>İksa ve derin kazı destek projeleri</h1>
+<p class="lead">İksa; bodrum katı ve derin temel kazılarında çevredeki zeminin, yolların ve komşu yapıların güvenliğini sağlayan destek sistemidir. Sistem seçimi kazı derinliğine, zemine, yeraltı suyuna ve komşu yapıların yakınlığına bağlıdır.</p>
+<div class="acts"><a class="btn fill" href="tel:+905551858376">+90 555 185 83 76</a><a class="btn" href="./#projeler">Projelerimiz</a></div></div>
+<svg viewBox="0 0 960 540" role="img" aria-label="Komşu yapı yanında ankrajlı kazıklı iksa kesiti ve kazı tabanı"><rect width="960" height="200" fill="url(#sky)"/><path d="M0 150C120 110 230 140 340 118C480 92 590 140 720 112C820 92 900 112 960 96V200H0Z" fill="var(--hill)" opacity=".7"/>
+<rect y="190" width="960" height="40" fill="var(--s1)"/><rect y="228" width="960" height="92" fill="var(--s2)"/><rect y="318" width="960" height="112" fill="var(--s3)"/><rect y="428" width="960" height="112" fill="var(--s4)"/><rect y="190" width="960" height="350" fill="url(#grain)"/><path d="M0 262H440C470 262 474 402 500 402H960" fill="none" stroke="var(--water)" stroke-width="2.5" stroke-dasharray="12 8"/><rect x="484" y="190" width="476" height="192" fill="var(--sky2)"/><path d="M484 382H960" stroke="var(--soil)" stroke-width="2" opacity=".5"/><rect x="150" y="70" width="190" height="120" fill="var(--bld)"/><rect x="150" y="70" width="190" height="8" fill="var(--bldt)"/><g fill="var(--win)"><rect x="170" y="92" width="34" height="28"/><rect x="226" y="92" width="34" height="28"/><rect x="282" y="92" width="34" height="28"/><rect x="170" y="136" width="34" height="28"/><rect x="226" y="136" width="34" height="28"/><rect x="282" y="136" width="34" height="28"/></g><rect x="140" y="190" width="210" height="14" fill="#9aa0a6"/><path d="M484 232L250 310" stroke="#3b4248" stroke-width="4"/><path d="M340 280L190 330" stroke="#a7adb2" stroke-width="15" stroke-linecap="round"/><rect x="480" y="220" width="16" height="24" fill="#f0b429"/><path d="M484 304L250 382" stroke="#3b4248" stroke-width="4"/><path d="M340 352L190 402" stroke="#a7adb2" stroke-width="15" stroke-linecap="round"/><rect x="480" y="292" width="16" height="24" fill="#f0b429"/><rect x="446" y="182" width="38" height="318" fill="#a3a8ad" stroke="#767c82" stroke-width="2"/><rect x="438" y="170" width="54" height="20" fill="#8d9399"/><g font-family="Source Sans 3,sans-serif" font-weight="600" font-size="20" fill="var(--soil)"><text x="20" y="292" fill="var(--water)">YASS</text><text x="368" y="156">Başlık kirişi</text><text x="196" y="446">Ankraj</text><text x="504" y="462">Kazıklı iksa perdesi</text><text x="640" y="372">Kazı tabanı</text><text x="150" y="58">Komşu yapı</text></g></svg>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Başlıca iksa sistemleri</h2>
+<table><thead><tr><th>Sistem</th><th>Uygun olduğu durum</th><th>Dikkat edilecek konu</th></tr></thead><tbody>
+<tr><th>Aralıklı kazıklı iksa</th><td data-l="Uygun">Yeraltı suyunun kazı tabanı altında kaldığı veya düşürüldüğü sahalar</td><td data-l="Dikkat">Kazık arasındaki zeminin püskürtme betonla korunması</td></tr>
+<tr><th>Kesişen kazıklı iksa</th><td data-l="Uygun">Yeraltı suyunun kazıya girmesinin sınırlanması gereken sahalar</td><td data-l="Dikkat">Kazık düşeyliği ve kesişme payı</td></tr>
+<tr><th>Berlin duvarı</th><td data-l="Uygun">Kazı sırasında kısa süre kendini tutabilen zeminler, geçici kazılar</td><td data-l="Dikkat">Geçirimsiz değildir; yeraltı suyu ayrıca denetlenmelidir</td></tr>
+<tr><th>Şevli kazı</th><td data-l="Uygun">Parsel çevresinde yeterli boş alan bulunan sahalar</td><td data-l="Dikkat">Şev eğimi, yağış ve yüzey suyu denetimi</td></tr>
+</tbody></table>
+<p style="margin-top:18px">Kazı derinliği arttıkça bu sistemler ankraj veya iç destekle birlikte kullanılır. Ankraj, komşu parselin altına giriyorsa parsel sahibinden veya ilgili idareden izin alınması gerekir.</p>
+</div></section>
+<section class="band sandb"><div class="wrap cols">
+<div><h2>Hesap ve tahkikler</h2>
+<ul class="tick"><li>Statik ve depremli toprak basınçları, su basıncı ve sürşarj yükleri</li><li>Kazı aşamalarına göre perde kesit tesirleri ve yatay yer değiştirme</li><li>Toptan göçme, taban kabarması ve gömme boyu güvenliği</li><li>Kazık, kuşak kirişi, ankraj ve iç destek boyutlandırması</li><li>Komşu yapılardaki oturma ve yer değiştirme</li></ul></div>
+<div><h2>Analiz yaklaşımı</h2>
+<p>Kazı aşamaları sonlu elemanlar yöntemiyle ve Winkler yaylı modelle ayrı ayrı çözülür. Sonuçlar karşılaştırılarak kesitler belirlenir.</p>
+<p>Firmamız, banka şubesi binalarının derin kazılarında kesişen kazık, aralıklı kazık ve Berlin duvarı seçeneklerini teknik olarak karşılaştırmıştır.</p></div>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Uygulama sırasında izleme</h2>
+<p>Kazı aşama aşama ilerletilir; desteği tamamlanmayan aşamanın altına inilmez. Perde tepesindeki yer değiştirmeler, komşu yapılar ve yeraltı suyu düzenli ölçülür. Ölçümler projede verilen sınırlara yaklaşırsa kazı durdurulur ve sistem yeniden değerlendirilir.</p>
+</div></section>
+<section class="band sandb faq"><div class="wrap">
+<h2>Sık sorulan sorular</h2>
+<div><h3>İksa projesi için hangi bilgiler gerekir?</h3><p>Zemin etüdü raporu, mimari ve temel planları, kazı kotları, parsel sınırları ile komşu yapıların temel ve bodrum bilgileri gerekir.</p></div>
+<div><h3>Berlin duvarı mı, kazıklı iksa mı?</h3><p>Berlin duvarı genellikle daha hızlı ve ekonomiktir, ancak daha esnektir ve suyu tutmaz. Komşu yapıların yakın olduğu veya yer değiştirmenin sınırlı tutulması gereken kazılarda kazıklı iksa öne çıkar.</p></div>
+</div></section>
+<section class="band call"><div class="wrap">
+<h2>Projeniz için görüşelim</h2>
+<p>Değerlendirme için zemin etüdü raporu, temel planı ve saha konumu yeterlidir. Erzurum merkezli firmamız, Türkiye genelindeki projelerde hizmet verir.</p>
+<a class="btn fill" href="tel:+905551858376">+90 555 185 83 76</a>
+<div class="others"><a href="cfa-kazik.html">CFA kazık</a><a href="fdp-kazik.html">FDP kazık</a><a href="fore-kazik.html">Fore kazık</a><a href="zemin-iyilestirme.html">Zemin iyileştirme</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Evreka Mühendislik ve Danışmanlık. Tüm hakları saklıdır. <a href="yasal-uyari.html">Yasal uyarı ve kullanım koşulları</a></span><span>Kazım Karabekir Paşa Mah. Kuru Hapan Sok. Gürcükapı İş Merkezi No: 2/601, Yakutiye / Erzurum</span></div></footer>
+</body>
+</html>
